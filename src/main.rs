@@ -1,7 +1,7 @@
 /*
-By: <Your Name Here>
+By: <Seren Greig>
 Date: 2026-03-09
-Program Details: <Program Description Here>
+Program Details: <A program to convert fahrenheit to celsius>
 */
 use std::io;
 fn main() {
